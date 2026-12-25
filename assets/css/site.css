@@ -143,7 +143,7 @@ html:not(.js) .view,.flat .view{display:none}
 .stop[aria-current] span{box-shadow:inset 0 -3px var(--acc)}
 
 /* Παράθυρο με αληθινό βίντεο μέσα στην πτήση, στο χιλιόμετρο όπου γυρίστηκε */
-.clip{display:block;width:100%;object-fit:cover;background:var(--dark)}
+.clip{display:block;width:100%;object-fit:cover;background:var(--dark) center/cover no-repeat}
 .hold{min-height:44px;padding:4px 0;background:none;border:0;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 html:not(.js) .hold{display:none}
 .look{margin:0 var(--gutter) 32px;max-width:560px;background:var(--dark);color:#fff}
@@ -388,7 +388,7 @@ html:not(.js) .arrows{display:none}
   .look .clip{aspect-ratio:2/1}
   .look figcaption{padding:10px 20px 4px}
   .film{height:78svh;max-height:none}
-  .film .clip{object-position:30% 50%}
+  .film .clip{object-position:30% 50%;background-position:30% 50%}
   .facts{gap:4px 22px;margin-top:12px}
   .facts dd{font-size:1.7rem}
   .facts dt{font-size:.8125rem}
